@@ -1,18 +1,20 @@
-I’m a solo founder building a portfolio of B2B software and services.
+![](./ridges.png)
 
-**Ventures**
+I bootstrap internet businesses.
 
-- [Fremey](https://fremey.com/) · Vendor credit recovery
+#### Ventures
+
+[Fremey](https://fremey.com/) · Vendor credit recovery
 
 <!--
-**Free tools**
+#### Free tools
 
-- [DriveOff](https://github.com/jbouhier/drive-off) · Transfer files from Windows to Mac
-- [Papoty](https://github.com/jbouhier/Papoty) · Text from your computer with Android
-- [MeowRR](https://github.com/jbouhier/meowrr) · Track your monthly recurring revenue
+[DriveOff](https://github.com/jbouhier/drive-off) · Transfer files from Windows to Mac<br>
+[Papoty](https://github.com/jbouhier/Papoty) · Text from your computer with Android<br>
+[MeowRR](https://github.com/jbouhier/meowrr) · Track your monthly recurring revenue
 -->
 
-**Writing**
+#### Writing
 
-- [Founder Playbook](https://jbouhier.com/articles/founder-playbook) · From zero to revenue
-- [Founder System](https://jbouhier.com/articles/founder-system) · Choose one idea, test it, keep what works
+[Founder Playbook](https://jbouhier.com/articles/founder-playbook) · From zero to revenue<br>
+[Founder System](https://jbouhier.com/articles/founder-system) · Choose one idea, test it, keep what works
